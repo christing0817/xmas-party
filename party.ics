@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Santa's Elf//Tipsy Little Christmas//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tipsy-little-christmas-2026@christing0817.github.io
+DTSTAMP:20261205T000000Z
+DTSTART:20261226T100000Z
+DTEND:20261226T140000Z
+SUMMARY:🥂 Tipsy Little Christmas 微醺小聖誕
+LOCATION:酒桃 Sake momo
+DESCRIPTION:Dress code：黑白為主、紅綠點綴\n記得帶交換禮物（包裝寫上你的禮物號碼）\nhttps://christing0817.github.io/xmas-party/
+URL:https://christing0817.github.io/xmas-party/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:明天微醺小聖誕！記得帶禮物 🎁
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT2H
+DESCRIPTION:今晚 18:00 酒桃 Sake momo 🥂
+END:VALARM
+END:VEVENT
+END:VCALENDAR
